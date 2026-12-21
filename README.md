@@ -1,27 +1,27 @@
-## Hallo, ich bin KungFuBrot 👋
+## Hi, I'm KungFuBrot 👋
 
-Softwareentwicklung mit C# / .NET, Schwerpunkt **KI-Agenten** und **Physical AI**.
+Software development with C# / .NET, focusing on **AI agents** and **Physical AI**.
 
-### 🤖 Referenzprojekte
+### 🤖 Reference projects
 
-| Projekt | Worum es geht | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| [**SnapmakerPhysicalAI**](https://github.com/KungFuBrot/SnapmakerPhysicalAI) | Ein KI-Agent sieht per Kamera die Arbeitsfläche eines Snapmaker A350T, plant Laser-, Fräs- und Druckjobs und führt sie über eine Sicherheitsschicht aus. | C#, .NET 10, OpenCV, LLM |
-| [**LlmHarness**](https://github.com/KungFuBrot/LlmHarness) | Eigene Agenten-Harness: Agentenschleife, Werkzeuge, Freigaben, Kontext, Tracing und Evaluation, unabhängig vom Anbieter. | C#, .NET 10 |
+| [**SnapmakerPhysicalAI**](https://github.com/KungFuBrot/SnapmakerPhysicalAI) | An AI agent watches the work area of a Snapmaker A350T through a camera, plans laser, CNC and print jobs and runs them through a safety layer. | C#, .NET 10, OpenCV, LLM |
+| [**LlmHarness**](https://github.com/KungFuBrot/LlmHarness) | My own agent harness: agent loop, tools, permissions, context, tracing and evaluation, independent of the model provider. | C#, .NET 10 |
 
-### 🌐 Websites zum Ausprobieren
+### 🌐 Websites to try
 
-| | Projekt | Worum es geht | |
+| | Project | What it is | |
 |---|---|---|---|
-| 🎮 | [RpgGodot](https://github.com/KungFuBrot/RpgGodot) | Kleines Rollenspiel in Godot | [▶ Spielen](https://kungfubrot.github.io/RpgGodot/) |
-| 🪐 | [SolarSystem](https://github.com/KungFuBrot/SolarSystem) | Sonnensystem für Kinder: Planeten antippen, eine Rakete fliegt hin | [▶ Öffnen](https://kungfubrot.github.io/SolarSystem/) |
-| 🏡 | [HomeSweetHome](https://github.com/KungFuBrot/HomeSweetHome) | Hauskauf-Planer, die Daten bleiben im Browser | [▶ Öffnen](https://kungfubrot.github.io/HomeSweetHome/) |
-| 🍿 | [Streaming](https://github.com/KungFuBrot/streaming) | Was gerade bei welchem Streamingdienst beliebt ist, täglich aktualisiert | [▶ Öffnen](https://kungfubrot.github.io/streaming/) |
-| 📈 | [Jobmarkt](https://github.com/KungFuBrot/jobmarkt) | Arbeitsmarkt für Softwareentwicklung in Deutschland, mit Vergleich zu den USA | [▶ Öffnen](https://kungfubrot.github.io/jobmarkt/) |
+| 🎮 | [RpgGodot](https://github.com/KungFuBrot/RpgGodot) | Small role-playing game in Godot | [▶ Play](https://kungfubrot.github.io/RpgGodot/) |
+| 🪐 | [SolarSystem](https://github.com/KungFuBrot/SolarSystem) | Solar system for children: tap a planet and a rocket flies there | [▶ Open](https://kungfubrot.github.io/SolarSystem/) |
+| 🏡 | [HomeSweetHome](https://github.com/KungFuBrot/HomeSweetHome) | Home purchase planner, data stays in the browser | [▶ Open](https://kungfubrot.github.io/HomeSweetHome/) |
+| 🍿 | [Streaming](https://github.com/KungFuBrot/streaming) | What is currently popular on which streaming service, updated daily | [▶ Open](https://kungfubrot.github.io/streaming/) |
+| 📈 | [Jobmarkt](https://github.com/KungFuBrot/jobmarkt) | Job market for software development in Germany, compared with the USA | [▶ Open](https://kungfubrot.github.io/jobmarkt/) |
 
-### 📱 Alte Geräte, neu genutzt
+### 📱 Old devices, new use
 
-| | Projekt | Worum es geht |
+| | Project | What it is |
 |---|---|---|
-| 🧸 | [Tierfon](https://github.com/KungFuBrot/tierfon) | Altes Smartphone als Spieltelefon für kleine Kinder: Tiere anrufen, Musik, Wetter, Weltall. Ohne Internet, mit Zeitlimit und Elternbereich |
-| 🌍 | [M10 Surftablet](https://github.com/KungFuBrot/m10-surftablet) | Altes Tablet mit LineageOS als schlankes Surftablet fürs Heimnetz |
+| 🧸 | [Tierfon](https://github.com/KungFuBrot/tierfon) | An old smartphone as a toy phone for small children: call animals, music, weather, space. No internet, with a time limit and a parents' area |
+| 🌍 | [M10 Surftablet](https://github.com/KungFuBrot/m10-surftablet) | An old tablet with LineageOS as a lean browsing tablet for the home network |
