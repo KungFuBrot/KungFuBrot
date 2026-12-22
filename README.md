@@ -16,15 +16,15 @@ Software development with C# / .NET, focusing on **AI agents** and **Physical AI
 | 🎮 | [RpgGodot](https://github.com/KungFuBrot/RpgGodot) | Small role-playing game in Godot | [▶ Play](https://kungfubrot.github.io/RpgGodot/) |
 | 🪐 | [SolarSystem](https://github.com/KungFuBrot/SolarSystem) | Solar system for children: tap a planet and a rocket flies there | [▶ Open](https://kungfubrot.github.io/SolarSystem/) |
 | 🏡 | [HomeSweetHome](https://github.com/KungFuBrot/HomeSweetHome) | Home purchase planner, data stays in the browser | [▶ Open](https://kungfubrot.github.io/HomeSweetHome/) |
-| 🍿 | [Streaming](https://github.com/KungFuBrot/streaming) | What is currently popular on which streaming service, updated daily | [▶ Open](https://kungfubrot.github.io/streaming/) |
-| 📈 | [Jobmarkt](https://github.com/KungFuBrot/jobmarkt) | Job market for software development in Germany, compared with the USA | [▶ Open](https://kungfubrot.github.io/jobmarkt/) |
+| 🍿 | [Streaming](https://github.com/KungFuBrot/Streaming) | What is currently popular on which streaming service, updated daily | [▶ Open](https://kungfubrot.github.io/Streaming/) |
+| 📈 | [Jobmarkt](https://github.com/KungFuBrot/Jobmarkt) | Job market for software development in Germany, compared with the USA | [▶ Open](https://kungfubrot.github.io/Jobmarkt/) |
 
 ### 📱 Old devices, new use
 
 | | Project | What it is |
 |---|---|---|
-| 🧸 | [Tierfon](https://github.com/KungFuBrot/tierfon) | An old smartphone as a toy phone for small children: call animals, music, weather, space. No internet, with a time limit and a parents' area |
-| 🌍 | [M10 Surftablet](https://github.com/KungFuBrot/m10-surftablet) | An old tablet with LineageOS as a lean browsing tablet for the home network |
+| 🧸 | [Tierfon](https://github.com/KungFuBrot/Tierfon) | An old smartphone as a toy phone for small children: call animals, music, weather, space. No internet, with a time limit and a parents' area |
+| 🌍 | [M10 Surftablet](https://github.com/KungFuBrot/M10-Surftablet) | An old tablet with LineageOS as a lean browsing tablet for the home network |
 
 ### 💡 Project ideas
 
