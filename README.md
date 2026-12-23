@@ -20,6 +20,12 @@ Software development with C# / .NET, focusing on **AI agents** and **Physical AI
 | 🍿 | [Streaming](https://github.com/KungFuBrot/Streaming) | What is currently popular on which streaming service, updated daily | [▶ Open](https://kungfubrot.github.io/Streaming/) |
 | 📈 | [Jobmarkt](https://github.com/KungFuBrot/Jobmarkt) | Job market for software development in Germany, compared with the USA | [▶ Open](https://kungfubrot.github.io/Jobmarkt/) |
 
+### 🚲 Android app
+
+| | Project | What it is | |
+|---|---|---|---|
+| 🚲 | [OpenFitBike](https://github.com/KungFuBrot/OpenFitBike) | Cycling app: live heart rate from a Fitbit Air, ride recording, bike route planning and navigation. First version, texts in German | [⬇ Download](https://github.com/KungFuBrot/OpenFitBike/releases/latest) |
+
 ### 📱 Old devices, new use
 
 | | Project | What it is |
@@ -35,4 +41,3 @@ Not built yet.
 |---|---|---|
 | 🤖 | [OttoRobot](https://github.com/KungFuBrot/OttoRobot) | Rebuild of the Otto DIY robot, documented along the way |
 | 🦆 | [OpenMicroDuck](https://github.com/KungFuBrot/OpenMicroDuck) | Rebuild of the XGO-Duck / Microduck walking robot |
-| 🚲 | [OpenFitBike](https://github.com/KungFuBrot/OpenFitBike) | Android cycling app in Flutter with Health Connect and Fitbit Air |
