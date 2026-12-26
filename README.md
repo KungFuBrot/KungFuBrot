@@ -26,7 +26,7 @@ Software development with C# / .NET, focusing on **AI agents** and **Physical AI
 
 | | Project | What it is | |
 |---|---|---|---|
-| 🚲 | [OpenFitBike](https://github.com/KungFuBrot/OpenFitBike) | Cycling app: live heart rate from a Fitbit Air, ride recording, bike route planning and navigation. First version, texts in German | [⬇ Download](https://github.com/KungFuBrot/OpenFitBike/releases/latest) |
+| 🚲 | [OpenHikeAndBike](https://github.com/KungFuBrot/OpenHikeAndBike) | Hiking and cycling app: live health data from a fitness tracker, tour recording, route planning and navigation. Early version, in English and German | [⬇ Download](https://github.com/KungFuBrot/OpenHikeAndBike/releases/latest) |
 
 ### 📱 Old devices, new use
 
