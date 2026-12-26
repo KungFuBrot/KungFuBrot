@@ -18,6 +18,7 @@ Software development with C# / .NET, focusing on **AI agents** and **Physical AI
 | 🪐 | [SolarSystem](https://github.com/KungFuBrot/SolarSystem) | Solar system for children: tap a planet and a rocket flies there | [▶ Open](https://kungfubrot.github.io/SolarSystem/) |
 | 🏡 | [HomeSweetHome](https://github.com/KungFuBrot/HomeSweetHome) | Home purchase planner, data stays in the browser | [▶ Open](https://kungfubrot.github.io/HomeSweetHome/) |
 | 🍿 | [Streaming](https://github.com/KungFuBrot/Streaming) | What is currently popular on which streaming service, updated daily | [▶ Open](https://kungfubrot.github.io/Streaming/) |
+| 🌅 | [ActivityFinder](https://github.com/KungFuBrot/ActivityFinder) | What is on near me today: events, family trips, ideas for the day, and a camp site search for all of Europe. Also as an Android app | [▶ Open](https://kungfubrot.github.io/ActivityFinder/) [⬇ App](https://github.com/KungFuBrot/ActivityFinder/releases/latest) |
 | 👁️ | [Durchblick](https://github.com/KungFuBrot/Durchblick) | How each party voted in the Bundestag, the state of the economy, government debt compared with other countries, and a private check for social benefits. Also as an Android app | [▶ Open](https://kungfubrot.github.io/Durchblick/) [⬇ App](https://github.com/KungFuBrot/Durchblick/releases/latest) |
 | 📈 | [Jobmarkt](https://github.com/KungFuBrot/Jobmarkt) | Job market for software development in Germany, compared with the USA | [▶ Open](https://kungfubrot.github.io/Jobmarkt/) |
 
