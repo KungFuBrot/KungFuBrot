@@ -21,6 +21,7 @@ Software development with C# / .NET, focusing on **AI agents** and **Physical AI
 
 | | Project | What it is | Try it |
 |---|---|---|---|
+| 🎨 | [**Farbenrausch**](https://github.com/KungFuBrot/Farbenrausch) | Paint with smoke, water and ink, let your own photos dissolve in them, mix colours like real paint, and play with six living works of art | [Browser](https://kungfubrot.github.io/Farbenrausch/)<br>[Android](https://github.com/KungFuBrot/Farbenrausch/releases/latest) |
 | 🎸 | [**JamBox**](https://github.com/KungFuBrot/JamBox) | Drum computer, and your own songs as guitar tablature: recognises the chords of a recording and plays at any speed | [Browser](https://kungfubrot.github.io/JamBox/)<br>[Android](https://github.com/KungFuBrot/JamBox/releases/latest) |
 | 🚲 | [**OpenHikeAndBike**](https://github.com/KungFuBrot/OpenHikeAndBike) | Hiking and cycling: route planning, navigation, tour recording, and live health data from a fitness tracker | [Android](https://github.com/KungFuBrot/OpenHikeAndBike/releases/latest) |
 | 🌅 | [**ActivityFinder**](https://github.com/KungFuBrot/ActivityFinder) | What is on near me today? Events, family trips and ideas for Germany, camp sites for all of Europe | [Browser](https://kungfubrot.github.io/ActivityFinder/)<br>[Android](https://github.com/KungFuBrot/ActivityFinder/releases/latest) |
