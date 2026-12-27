@@ -2,6 +2,8 @@
 
 Software development with C# / .NET, focusing on **AI agents** and **Physical AI**. In my spare time I build games and apps, all free and without ads.
 
+### ➜ [kungfubrot.github.io](https://kungfubrot.github.io/): all projects with pictures
+
 ### 🤖 AI agents and robots
 
 | | Project | What it is | Status |
