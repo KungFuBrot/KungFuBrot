@@ -33,9 +33,7 @@ Software development with C# / .NET, focusing on **AI agents** and **Physical AI
 
 | | Project | What it is | Try it |
 |---|---|---|---|
-| 👁️ | [**Durchblick**](https://github.com/KungFuBrot/Durchblick) | German politics: how each party voted, economy, taxes and debt, and a private check for social benefits | [Browser](https://kungfubrot.github.io/Durchblick/) (German)<br>[Android](https://github.com/KungFuBrot/Durchblick/releases/latest) |
-| 🍿 | [**Streaming**](https://github.com/KungFuBrot/Streaming) | What is popular on which streaming service in Germany, updated daily (in German) | [Browser](https://kungfubrot.github.io/Streaming/) |
-| 📈 | [**Jobmarkt**](https://github.com/KungFuBrot/Jobmarkt) | Job market for software development in Germany, compared with the USA (in German) | [Browser](https://kungfubrot.github.io/Jobmarkt/) |
+| 👁️ | [**Durchblick**](https://github.com/KungFuBrot/Durchblick) | German politics: how each party voted, economy, job market, taxes and debt, and a private check for social benefits | [Browser](https://kungfubrot.github.io/Durchblick/) (German)<br>[Android](https://github.com/KungFuBrot/Durchblick/releases/latest) |
 
 ### ♻️ Old devices, new use
 
